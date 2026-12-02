@@ -556,6 +556,10 @@ Update the hub before enabling [local provider hooks](docs/hook-collectors.md) o
 agent: custom collectors require the new hub's account-membership and completion
 support. Native collection needs no new configuration.
 
+Upgrading from 0.10 keeps database layout 35, including measurements, agent-work
+history, boards, settings and encrypted connections. Reload open dashboard tabs
+after the hub starts so they pick up the new history protocol.
+
 On each machine, run `quotum update`, then restart the background agent with
 `quotum stop` and `quotum start` (or restart its service). With npm, use the latest
 `quotum` package. Update the hub first: older agents still deliver measurements to the
